@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "6.6.0",
+  "versionCode": 17,
+  "versionName": "6.6.1",
   "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
-  "changelogEn": "• Redesigned Home device showcase with Apple Liquid Glass aesthetic\n• Added floating studio pedestal, specular light sweep & animated RF reticle\n• Harmonized translucent floating navigation bar for Light & Dark modes",
-  "changelogEs": "• Nuevo escenario principal estilo Apple Liquid Glass con cristal translúcido\n• Efecto de levitación 3D, reflejo especular y ondas RF animadas\n• Barra flotante armonizada en modo claro y oscuro",
-  "changelogZh": "• 主界面设备舞台全面升级为苹果 Liquid Glass 液态玻璃质感\n• 新增机身柔和悬浮、顶部玻璃高光扫光与精密旋转射频刻度环\n• 底部悬浮导航栏与浅/深色液态玻璃背景融为一体"
+  "changelogEn": "• Improved Bluetooth reconnect status: shows pulsing 'Reconnecting…' and disables Read/Write during reconnection\n• Automatically returns to green 'Radio Connected' on success, or shows a clear Reconnect prompt on failure\n• All improvements synced across English, Spanish & Chinese",
+  "changelogEs": "• Estado de reconexión Bluetooth mejorado: muestra 'Reconectando…' y desactiva Leer/Escribir durante la reconexión\n• Vuelve automáticamente a verde 'Radio conectada' si tiene éxito, o indica claramente volver a conectar si falla\n• Optimizado en español, inglés y chino",
+  "changelogZh": "• 优化蓝牙自动重连交互：重连期间顶部胶囊显示脉冲橙色「重连中…」，读取与写入按钮严格禁用置灰\n• 重连成功自动恢复绿色「对讲机已连接」，重连失败明确红色提醒并切换为「重新连接对讲机」\n• 中 / 英 / 西三种语言全面同步优化"
 }
