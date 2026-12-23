@@ -1,9 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "6.6.2",
-  "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
+  "versionCode": 20,
+  "versionName": "6.6.4",
+  "apkUrl": "https://anytone.barcelona-hbw.workers.dev/V20-V21%20Radio%20Programming%20Software.apk",
+  "fallbackApkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
-  "changelogEn": "• Removed Russian from Radio Voice language options while preserving exact hardware protocol mapping (EN / ZH / PT / ES / DE)\n• Legacy radio configs or backups previously set to slot 2 safely default to English",
-  "changelogEs": "• Se eliminó el ruso de las opciones de idioma de voz de la radio manteniendo la asignación exacta del protocolo (EN / ZH / PT / ES / DE)\n• Las configuraciones anteriores en la ranura 2 pasan automáticamente a inglés",
-  "changelogZh": "• 移除软件端「机身播报语言」中的俄语选项，仅保留英语 / 中文 / 葡萄牙语 / 西班牙语 / 德语，并严格保持底层硬件索引映射不错位\n• 读取到原俄语槽位或旧备份文件时自动安全回退为英语"
+  "changelogEn": "• Fixed top-right language switcher pill layout so EN / ES / 中文 never clip or overflow on any screen width or font scale\n• Upgraded in-app auto-update to Dual-Source Failover (Cloudflare primary + GitHub Pages automatic fallback)\n• Added instant on-screen toast and inline feedback right below 'Check for Updates'",
+  "changelogEs": "• Corregido el botón de idioma superior derecho para que EN / ES / 中文 nunca se recorte en ninguna pantalla ni tamaño de fuente\n• Actualización automática mejorada con respaldo dual (Cloudflare principal + GitHub Pages de respaldo)\n• Nuevo aviso inmediato al pulsar 'Buscar actualizaciones'",
+  "changelogZh": "• 修复主页右上角语言切换按钮排版：优化顶栏空间分配并解除固定高度裁剪，EN / ES / 中文在任意屏幕宽度和系统大字号下均完整居中不截断\n• 升级软件内自动更新为「Cloudflare 主线路 + GitHub Pages 备用」双源容灾，更新检测与 APK 下载均支持自动切换\n• 手动点击「检查软件更新」时在按钮下方和屏幕底部即时显示检查结果与网络状态"
 }
