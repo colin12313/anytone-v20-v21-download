@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "6.6.1",
+  "versionCode": 18,
+  "versionName": "6.6.2",
   "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
-  "changelogEn": "• Improved Bluetooth reconnect status: shows pulsing 'Reconnecting…' and disables Read/Write during reconnection\n• Automatically returns to green 'Radio Connected' on success, or shows a clear Reconnect prompt on failure\n• All improvements synced across English, Spanish & Chinese",
-  "changelogEs": "• Estado de reconexión Bluetooth mejorado: muestra 'Reconectando…' y desactiva Leer/Escribir durante la reconexión\n• Vuelve automáticamente a verde 'Radio conectada' si tiene éxito, o indica claramente volver a conectar si falla\n• Optimizado en español, inglés y chino",
-  "changelogZh": "• 优化蓝牙自动重连交互：重连期间顶部胶囊显示脉冲橙色「重连中…」，读取与写入按钮严格禁用置灰\n• 重连成功自动恢复绿色「对讲机已连接」，重连失败明确红色提醒并切换为「重新连接对讲机」\n• 中 / 英 / 西三种语言全面同步优化"
+  "changelogEn": "• Removed Russian from Radio Voice language options while preserving exact hardware protocol mapping (EN / ZH / PT / ES / DE)\n• Legacy radio configs or backups previously set to slot 2 safely default to English",
+  "changelogEs": "• Se eliminó el ruso de las opciones de idioma de voz de la radio manteniendo la asignación exacta del protocolo (EN / ZH / PT / ES / DE)\n• Las configuraciones anteriores en la ranura 2 pasan automáticamente a inglés",
+  "changelogZh": "• 移除软件端「机身播报语言」中的俄语选项，仅保留英语 / 中文 / 葡萄牙语 / 西班牙语 / 德语，并严格保持底层硬件索引映射不错位\n• 读取到原俄语槽位或旧备份文件时自动安全回退为英语"
 }
