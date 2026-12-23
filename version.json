@@ -1,8 +1,8 @@
 {
   "versionCode": 20,
   "versionName": "6.6.4",
-  "apkUrl": "https://anytone.barcelona-hbw.workers.dev/V20-V21%20Radio%20Programming%20Software.apk",
-  "fallbackApkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
+  "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
+  "fallbackApkUrl": "https://anytone.barcelona-hbw.workers.dev/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
   "changelogEn": "• Fixed top-right language switcher pill layout so EN / ES / 中文 never clip or overflow on any screen width or font scale\n• Upgraded in-app auto-update to Dual-Source Failover (Cloudflare primary + GitHub Pages automatic fallback)\n• Added instant on-screen toast and inline feedback right below 'Check for Updates'",
   "changelogEs": "• Corregido el botón de idioma superior derecho para que EN / ES / 中文 nunca se recorte en ninguna pantalla ni tamaño de fuente\n• Actualización automática mejorada con respaldo dual (Cloudflare principal + GitHub Pages de respaldo)\n• Nuevo aviso inmediato al pulsar 'Buscar actualizaciones'",
