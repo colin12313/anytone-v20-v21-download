@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "6.6.4",
+  "versionCode": 21,
+  "versionName": "6.6.5",
   "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
   "fallbackApkUrl": "https://anytone.barcelona-hbw.workers.dev/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
-  "changelogEn": "• Fixed top-right language switcher pill layout so EN / ES / 中文 never clip or overflow on any screen width or font scale\n• Upgraded in-app auto-update to Dual-Source Failover (Cloudflare primary + GitHub Pages automatic fallback)\n• Added instant on-screen toast and inline feedback right below 'Check for Updates'",
-  "changelogEs": "• Corregido el botón de idioma superior derecho para que EN / ES / 中文 nunca se recorte en ninguna pantalla ni tamaño de fuente\n• Actualización automática mejorada con respaldo dual (Cloudflare principal + GitHub Pages de respaldo)\n• Nuevo aviso inmediato al pulsar 'Buscar actualizaciones'",
-  "changelogZh": "• 修复主页右上角语言切换按钮排版：优化顶栏空间分配并解除固定高度裁剪，EN / ES / 中文在任意屏幕宽度和系统大字号下均完整居中不截断\n• 升级软件内自动更新为「Cloudflare 主线路 + GitHub Pages 备用」双源容灾，更新检测与 APK 下载均支持自动切换\n• 手动点击「检查软件更新」时在按钮下方和屏幕底部即时显示检查结果与网络状态"
+  "changelogEn": "• Restored the top-left AnyTone logo back to its original full size (22dp) while keeping the non-clipping language switcher\n• Accelerated in-app APK downloads: removed CDN cache-busting timestamps, enabled 64KB buffered streaming, and prioritized the fastest reachable mirror automatically",
+  "changelogEs": "• Restaurado el logotipo de AnyTone superior izquierdo a su tamaño original (22dp) manteniendo el selector de idioma sin recortes\n• Descargas de actualización más rápidas: caché CDN optimizada, búfer de 64KB y selección automática del servidor más rápido",
+  "changelogZh": "• 恢复主页左上角 AnyTone 品牌 Logo 至原有的 22dp 标准尺寸，同时保持右上角语言切换胶囊不截断\n• 优化应用内升级下载速度：移除 APK 下载随机时间戳以命中 CDN 边缘高速缓存、升级 64KB 缓冲流并自动优先选用当前可达的最快线路"
 }
