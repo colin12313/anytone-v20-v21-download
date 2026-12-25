@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "6.6.6",
+  "versionCode": 23,
+  "versionName": "6.6.7",
   "apkUrl": "https://colin12313.github.io/anytone-v20-v21-download/V20-V21%20Radio%20Programming%20Software.apk",
   "fallbackApkUrl": "https://anytone.barcelona-hbw.workers.dev/V20-V21%20Radio%20Programming%20Software.apk",
   "forceUpdate": false,
-  "changelogEn": "• Refined home top bar: aligned the AnyTone logo cleanly with the right-side action icons and removed the redundant version label below the logo\n• Polished in-app update prompts for a cleaner, simpler user experience",
-  "changelogEs": "• Barra superior perfeccionada: logotipo AnyTone alineado con los iconos derechos y etiqueta de versión redundante eliminada\n• Avisos de búsqueda de actualizaciones más limpios y claros",
-  "changelogZh": "• 优化主页顶栏视觉：移除左上角 Logo 下方的多余版本号，并将 AnyTone 徽标与右侧帮助、蓝牙、主题及语言图标居中平齐\n• 精简检查软件更新时的提示文案，界面更简洁专业"
+  "changelogEn": "• Added a gentle first-time pulsing highlight around the top Help (?) icon to guide new users; automatically clears after your first tap\n• Enhanced the floating bottom navigation dock so all four tabs display clear icons and labels with crisp Liquid Glass contrast",
+  "changelogEs": "• Añadido un suave halo animado en el icono de Ayuda (?) para nuevos usuarios, que desaparece tras pulsarlo una vez\n• Barra inferior flotante mejorada: las cuatro pestañas muestran iconos y etiquetas claros con estética Liquid Glass",
+  "changelogZh": "• 新增首次安装顶部帮助（?）按钮脉动光环与角标高亮引导，点击一次后自动永久消失\n• 优化底部悬浮玻璃导航栏：四个功能页均清晰展示图标与名称，增强层次感与辨识度，同时保持整体液态玻璃美感"
 }
